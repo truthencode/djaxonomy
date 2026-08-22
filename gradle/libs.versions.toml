@@ -26,47 +26,48 @@ xodus = [
 #scala-logging = ["typesafe-scala-logging-s213", "typesafe-config"]
 [plugins]
 com-adarshr-test-logger = "com.adarshr.test-logger:4.0.0"
-com-dorongold-task-tree = "com.dorongold.task-tree:4.0.1"
+com-dorongold-task-tree = "com.dorongold.task-tree:4.0.2"
 com-github-ManifestClasspath = "com.github.ManifestClasspath:0.1.0-RELEASE"
-com-github-ben-manes-versions = "com.github.ben-manes.versions:0.54.0"
+com-github-ben-manes-versions = "com.github.ben-manes.versions:0.61.0"
 com-vanniktech-dependency-graph-generator = "com.vanniktech.dependency.graph.generator:0.8.0"
 com-zlad-gradle-avrohugger = "com.zlad.gradle.avrohugger:1.1.0"
 errorprone = "net.ltgt.errorprone:5.1.0"
-io-gatling-gradle = "io.gatling.gradle:3.15.0.2"
+io-gatling-gradle = "io.gatling.gradle:3.15.1.2"
 lombok = "io.freefair.lombok:9.5.0"
-nl-littlerobots-version-catalog-update = "nl.littlerobots.version-catalog-update:1.1.0"
-nullaway = "net.ltgt.nullaway:3.0.0"
-org-openapi-generator = "org.openapi.generator:7.22.0"
-org-scoverage = "org.scoverage:8.1"
-org-sonarqube = "org.sonarqube:7.3.0.8198"
+nl-littlerobots-version-catalog-update = "nl.littlerobots.version-catalog-update:1.1.1"
+nullaway = "net.ltgt.nullaway:3.1.0"
+org-openapi-generator = "org.openapi.generator:7.24.0"
+org-scoverage = "org.scoverage:9.1"
+org-sonarqube = "org.sonarqube:7.4.0.8496"
 ru-vyarus-mkdocs = "ru.vyarus.mkdocs:4.0.1"
 
 [versions]
-allure = "2.34.0"
+allure = "2.35.4"
 assertj = "3.27.7"
-avro = "1.12.1"
+avro = "1.12.2"
 avrohugger-plugin = "1.1.0"
 bloop = "1.6.4"
 bootstrap = "5.3.8"
-chimney = "1.10.0"
+chimney = "1.11.0"
 ci-detect-plugin = "0.5.0"
 com-clever-cloud-pulsar4s = "2.12.0.1"
-com-typesafe = "1.4.8"
+com-typesafe = "1.4.9"
 configs = "0.6.1"
 eclipse-microprofile = "3.1.1"
-enumeratum = "1.9.7"
+enumeratum = "1.9.8"
 errorprone-plugin = "5.1.0"
-errorprone-processor = "2.49.0"
+errorprone-processor = "2.50.0"
 freefair-lombok-plugin = "9.5.0"
-getquill = "4.8.6"
-guava-truth = "33.6.0-jre"
+getquill = "4.8.4"
+guava-truth = "33.7.1-jre"
+h2 = "2.4.240"
 hadoop = "3.5.0"
 hamcrest = "3.0"
-hibernate-validator = "9.1.0.Final"
+hibernate-validator = "9.1.3.Final"
 hoplite = "2.9.0"
 htmx = "2.0.10"
 hypersistence = "3.15.2"
-jackson = "2.21.3"
+jackson = "2.22.2"
 jakarta-annotations = "3.0.0"
 jakarta-inject = "2.0.1"
 jakarta-servlet-jakarta-servlet-api = "6.1.0"
@@ -76,60 +77,60 @@ jetbrains-annotations = "26.1.0"
 jetbrains-xodus = "2.0.1"
 jquery = "4.0.0"
 json4s = "4.1.0-M8"
-jspecify = "1.0.0"
+jspecify = "1.0.1"
 jstachio = "1.3.7"
 junit-pioneer = "2.3.0"
-junit5 = "6.0.3"
+junit5 = "6.1.3"
 kordamp-jandex-gradle-plugin = "2.3.0"
-kotest = "6.1.11"
-kotlin = "2.3.21"
-logback = "1.5.32"
+kotest = "6.2.4"
+kotlin = "2.4.10"
+logback = "1.6.3"
 lombok = "1.18.46"
-manifold = "2026.1.6"
+manifold = "2026.1.12"
 me-atrox-haikunator-haikunator = "2.0.1"
 mockito = "5.23.0"
 monix = "3.4.1"
 moshi = "1.15.2"
-mutiny-vertx = "3.22.2"
+mutiny-vertx = "4.0.1"
 node-gradle = "7.1.0"
-nullaway = "0.13.4"
+nullaway = "0.14.0"
 nullaway-plugin = "3.0.0"
-org-apache-camel = "4.20.0"
-org-cometd-java = "9.0.0"
-org-eclipse-jetty = "12.1.9"
-org-testcontainers = "_"
-org-wvlet-airframe = "2026.1.6"
-oshai-logging = "8.0.02"
+org-apache-camel = "4.22.0"
+org-cometd-java = "9.0.1"
+org-eclipse-jetty = "12.1.12"
+org-testcontainers = "2.0.5"
+org-wvlet-airframe = "2026.2.2"
+oshai-logging = "8.0.4"
 pearx-kasechange = "1.4.1"
-quarkus = "3.35.3"
+quarkus = "3.39.0"
 quarkus-cucumber = "1.3.0"
 quarkus-freemarker = "1.3.0"
 quarkus-gradle-plugin = "3.35.3"
-quarkus-renarde = "3.1.6"
+quarkus-renarde = "3.1.8"
 quarkus-s3 = "1.0.0"
 refreshVersions-plugin = "0.60.6"
 savro = "0.12.1"
 scala-logging = "3.9.6"
 scala-scraper = "3.2.0"
 scala2-version = "2.13.18"
-scala3-version = "3.8.3"
+scala3-version = "3.8.4"
 scalaFmt = "3.1.1"
 scalacheck = "1.19.0"
-scalafix-plugin = "0.2.6"
+scalafix-plugin = "0.2.9"
 #scalatest = "3.3.0.0-SNAP4"
-scalatest = "3.3.0-SNAP4"
+scalatest = "3.3.0-alpha.2"
 scalatestplus = "3.2.19.0"
 scoverage-engine = "2.5.2"
 scoverage-plugin = "8.1"
-sonarqube = "7.3.0.8198"
+sonarqube = "7.4.0.8496"
 sortablejs = "1.15.7"
-spotless-plugin = "8.5.1"
+spotless-plugin = "8.10.0"
 sqldelight = "2.3.2"
 sttp = "3.11.0"
-taxi-lang = "1.70.2"
+taxi-lang = "1.71.1"
 truth = "1.4.5"
 # version-plugin = "0.53.0"
-version-catalog-plugin = "1.1.0"
+version-catalog-plugin = "1.1.1"
 vertx = "4.5.11"
 zio-dev = "2.1.26"
 zio-prelude = "2.1.26"
@@ -140,7 +141,7 @@ airframe-config-s213 = { module = "org.wvlet.airframe:airframe-config_2.13", ver
 airframe-http-finagle-s213 = { module = "org.wvlet.airframe:airframe-http-finagle_2.13", version.ref = "org-wvlet-airframe" }
 airframe-s213 = { module = "org.wvlet.airframe:airframe_2.13", version.ref = "org-wvlet-airframe" }
 allure-bom = { module = "io.qameta.allure:allure-bom", version.ref = "allure" }
-annotations = "org.jetbrains:annotations:26.1.0"
+annotations = { module = "org.jetbrains:annotations", version.ref = "jetbrains-annotations" }
 antlr4 = "org.antlr:antlr4:4.13.2"
 apache-hadoop-common = { module = "org.apache.hadoop:hadoop-common", version.ref = "hadoop" }
 apache-logging-log4j-log4j-core = "org.apache.logging.log4j:log4j-core:3.0.0-beta3"
@@ -153,7 +154,7 @@ camel-componentdsl = { module = "org.apache.camel:camel-componentdsl", version.r
 camel-core = { module = "org.apache.camel:camel-core", version.ref = "org-apache-camel" }
 camel-main = { module = "org.apache.camel:camel-main", version.ref = "org-apache-camel" }
 camel-pulsar = { module = "org.apache.camel:camel-pulsar", version.ref = "org-apache-camel" }
-camel-testcontainers-junit5 = "org.apache.camel:camel-testcontainers-junit5:_"
+camel-testcontainers-junit5 = { module = "org.apache.camel:camel-testcontainers-junit5", version.ref = "org-testcontainers" }
 cashapp-sqldelight-plugin = { module = "app.cash.sqldelight:gradle-plugin", version.ref = "sqldelight" }
 chimney-s213 = { module = "io.scalaland:chimney_2.13", version.ref = "chimney" }
 chimney-s3 = { module = "io.scalaland:chimney_3", version.ref = "chimney" }
@@ -164,7 +165,7 @@ concordion = "org.concordion:concordion:4.0.1"
 concordion-collapse-output-extension = "org.concordion:concordion-collapse-output-extension:1.0.0"
 concordion-embed-extension = "org.concordion:concordion-embed-extension:1.2.0"
 config = { module = "com.typesafe:config", version.ref = "com-typesafe" }
-core-s3 = "com.softwaremill.sttp.client3:core_3:3.11.0"
+core-s3 = { module = "com.softwaremill.sttp.client3:core_3", version.ref = "sttp" }
 dev-zio-prelude-s213 = { module = "dev.zio:zio-prelude_2.13", version.ref = "zio-prelude" }
 dev-zio-prelude-s3 = { module = "dev.zio:zio-prelude_3", version.ref = "zio-prelude" }
 dev-zio-s213 = { module = "dev.zio:zio_2.13", version.ref = "zio-dev" }
@@ -186,13 +187,14 @@ fasterxml-jackson-module-s3 = { module = "com.fasterxml.jackson.module:jackson-m
 flexmark-all = "com.vladsch.flexmark:flexmark-all:0.64.8"
 flyway-database-postgresql = { module = "org.flywaydb:flyway-database-postgresql" }
 freefair-lombok-plugin = { module = "io.freefair.gradle:lombok-plugin", version.ref = "freefair-lombok-plugin" }
-gatling-charts-highcharts = "io.gatling.highcharts:gatling-charts-highcharts:3.15.0"
+gatling-charts-highcharts = "io.gatling.highcharts:gatling-charts-highcharts:3.15.1"
 github-oshai-kotlin-logging = { module = "io.github.oshai:kotlin-logging-jvm", version.ref = "oshai-logging" }
 google-truth = { module = "com.google.truth:truth", version.ref = "truth" }
 gradle-bloop-plugin-s213 = { module = "ch.epfl.scala:gradle-bloop_2.13", version.ref = "bloop" }
 # Guava Needed to force truth to NOT pollute with andriod version
 guava-jre = { module = "com.google.guava:guava", version.ref = "guava-truth" }
-h2 = "com.h2database:h2:_"
+h2 = { module = "com.h2database:h2", version.ref = "h2" }
+# TODO: track down why this is needed, and if it can be removed
 hamcrest-all = { module = "org.hamcrest:hamcrest-all", version.ref = "hamcrest" }
 hamcrest-core = { module = "org.hamcrest:hamcrest", version.ref = "hamcrest" }
 hibernate-validator = { module = "org.hibernate.validator:hibernate-validator", version.ref = "hibernate-validator" }
@@ -200,7 +202,7 @@ hoplite-core = { module = "com.sksamuel.hoplite:hoplite-core", version.ref = "ho
 hoplite-hocon = { module = "com.sksamuel.hoplite:hoplite-hocon", version.ref = "hoplite" }
 hoplite-yaml = { module = "com.sksamuel.hoplite:hoplite-yaml", version.ref = "hoplite" }
 hypersistence-utils = { module = "io.hypersistence:hypersistence-utils-hibernate-63", version.ref = "hypersistence" }
-hypersistence-utils-hibernate = "io.hypersistence:hypersistence-utils-hibernate-63:3.15.2"
+hypersistence-utils-hibernate = "io.hypersistence:hypersistence-utils-hibernate-63:3.15.5"
 io-jstach-jstachio = { module = "io.jstach:jstachio", version.ref = "jstachio" }
 io-jstach-jstachio-processor = { module = "io.jstach:jstachio-apt", version.ref = "jstachio" }
 io-quarkiverse-renarde-quarkus-renarde-oidc = { module = "io.quarkiverse.renarde:quarkus-renarde-oidc", version.ref = "quarkus-renarde" }
@@ -213,7 +215,7 @@ jakarta-inject = { module = "jakarta.inject:jakarta.inject-api", version.ref = "
 jakarta-inject-api = { module = "jakarta.inject:jakarta.inject-api", version.ref = "jakarta-inject" }
 jakarta-servlet-jakarta-servlet-api = { module = "jakarta.servlet:jakarta.servlet-api", version.ref = "jakarta-servlet-jakarta-servlet-api" }
 jakarta-validation = { module = "jakarta.validation:jakarta.validation-api", version.ref = "jakarta-validation" }
-jandex = "io.smallrye:jandex:3.5.3"
+jandex = "io.smallrye:jandex:3.6.0"
 javax-servlet-api = "javax.servlet:javax.servlet-api:4.0.1"
 javax-ws-rs-api = "javax.ws.rs:javax.ws.rs-api:2.1.1"
 jayway-jsonpath = { module = "com.jayway.jsonpath:json-path", version.ref = "jayway-jsonpath" }
@@ -228,7 +230,7 @@ junit-jupiter-engine = { module = "org.junit.jupiter:junit-jupiter-engine" }
 junit-pioneer = { module = "org.junit-pioneer:junit-pioneer", version.ref = "junit-pioneer" }
 junit-platform-engine = { module = "org.junit.platform:junit-platform-engine" }
 junit-platform-launcher = { module = "org.junit.platform:junit-platform-launcher" }
-junit-platform-reporting = "org.junit.platform:junit-platform-reporting:6.0.3"
+junit-platform-reporting = "org.junit.platform:junit-platform-reporting:6.1.3"
 junit-platform-runner = { module = "org.junit.platform:junit-platform-runner" }
 junit-s3 = "org.scalatestplus:junit-5-10_3:3.2.19.1"
 junit-vintage-engine = { module = "org.junit.vintage:junit-vintage-engine" }
@@ -282,12 +284,12 @@ org-eclipse-jetty-jetty-util-ajax = { module = "org.eclipse.jetty:jetty-util-aja
 org-testcontainers-junit-jupiter = { module = "org.testcontainers:junit-jupiter", version.ref = "org-testcontainers" }
 pearx-kasechange = { module = "net.pearx.kasechange:kasechange", version.ref = "pearx-kasechange" }
 pulsar = { module = "org.testcontainers:pulsar", version.ref = "org-testcontainers" }
-pulsar-client-all = "org.apache.pulsar:pulsar-client-all:4.2.1"
+pulsar-client-all = "org.apache.pulsar:pulsar-client-all:4.2.4"
 pulsar4s-avro-s213 = { module = "com.clever-cloud.pulsar4s:pulsar4s-avro_2.13", version.ref = "com-clever-cloud-pulsar4s" }
 pulsar4s-core-s213 = { module = "com.clever-cloud.pulsar4s:pulsar4s-core_2.13", version.ref = "com-clever-cloud-pulsar4s" }
 pulsar4s-monix-s213 = { module = "com.clever-cloud.pulsar4s:pulsar4s-monix_2.13", version.ref = "com-clever-cloud-pulsar4s" }
 quarkus-arc = { module = "io.quarkus:quarkus-arc" }
-quarkus-bom = "io.quarkus.platform:quarkus-bom:3.35.3"
+quarkus-bom = "io.quarkus.platform:quarkus-bom:3.38.3"
 quarkus-cucumber = { module = "io.quarkiverse.cucumber:quarkus-cucumber", version.ref = "quarkus-cucumber" }
 quarkus-flyway = { module = "io.quarkus:quarkus-flyway" }
 quarkus-freemarker = { module = "io.quarkiverse.freemarker:quarkus-freemarker", version.ref = "quarkus-freemarker" }
@@ -327,8 +329,8 @@ quarkus-smallrye-health = { module = "io.quarkus:quarkus-smallrye-health" }
 quarkus-smallrye-metrics = { module = "io.quarkus:quarkus-smallrye-metrics" }
 quarkus-smallrye-openapi = { module = "io.quarkus:quarkus-smallrye-openapi" }
 quarkus-webjars = { module = "io.quarkus:quarkus-web-dependency-locator", version.ref = "quarkus" }
-quill-core-s213 = "io.getquill:quill-core_2.13:4.8.5"
-quill-jdbc-monix-s213 = "io.getquill:quill-jdbc-monix_2.13:4.8.4"
+quill-core-s213 = {module = "io.getquill:quill-core_2.13", version.ref = "getquill"}
+quill-jdbc-monix-s213 = {module = "io.getquill:quill-jdbc-monix_2.13", version.ref = "getquill"}
 quill-monix-s213 = { module = "io.getquill:quill-monix_2.13", version.ref = "getquill" }
 quill-sql-s213 = { module = "io.getquill:quill-sql_2.13", version.ref = "getquill" }
 quill-sql-s3 = { module = "io.getquill:quill-sql_3", version.ref = "getquill" }
@@ -338,7 +340,7 @@ ruippeixotog-scala-scraper-s213 = { module = "net.ruippeixotog:scala-scraper_2.1
 ruippeixotog-scala-scraper-s3 = { module = "net.ruippeixotog:scala-scraper_3", version.ref = "scala-scraper" }
 savro-s213 = { module = "ca.dataedu:savro_2.13", version.ref = "savro" }
 scala-compiler-s3 = { module = "org.scala-lang:scala3-compiler_3", version.ref = "scala3-version" }
-scala-extensions = "io.rest-assured:scala-extensions:6.0.0"
+scala-extensions = "io.rest-assured:scala-extensions:6.0.1"
 scala-library = "org.scala-lang:scala-library:2.13.18"
 scala-library-s3 = { module = "org.scala-lang:scala3-library_3", version.ref = "scala3-version" }
 scala-logging-s213 = { module = "com.typesafe.scala-logging:scala-logging_2.13" }
@@ -346,9 +348,9 @@ scala-logging-s3 = { module = "com.typesafe.scala-logging:scala-logging_3", vers
 scala-scraper-s3 = { module = "net.ruippeixotog:scala-scraper_3", version.ref = "scala-scraper" }
 scala-stm-s213 = "org.scala-stm:scala-stm_2.13:0.11.1"
 scala2-library = { module = "org.scala-lang:scala-library", version.ref = "scala2-version" }
-scala3-compiler-s3 = "org.scala-lang:scala3-compiler_3:3.8.3"
+scala3-compiler-s3 = { module = "org.scala-lang:scala3-compiler_3", version.ref = "scala3-version" }
 scala3-library = { module = "org.scala-lang:scala3-library_3", version.ref = "scala3-version" }
-scala3-library-s3 = "org.scala-lang:scala3-library_3:3.8.3"
+scala3-library-s3 = { module = "org.scala-lang:scala3-library_3", version.ref = "scala3-version" }
 scalac-scoverage-plugin = { module = "org.scoverage:org.scoverage.gradle.plugin", version.ref = "scoverage-plugin" }
 scalacheck-s213 = { module = "org.scalacheck:scalacheck_2.13", version.ref = "scalacheck" }
 scalacheck-s3 = { module = "org.scalacheck:scalacheck_3", version.ref = "scalacheck" }
@@ -361,7 +363,7 @@ scalatest-plus-mockito-s213 = { module = "org.scalatestplus:mockito-5-12_2.13", 
 scalatest-plus-mockito-s3 = { module = "org.scalatestplus:mockito-5-12_3", version.ref = "scalatestplus" }
 scalatest-plus-scalacheck-s213 = { module = "org.scalatestplus:scalacheck-1-18_2.13", version.ref = "scalatestplus" }
 scalatest-plus-scalacheck-s3 = { module = "org.scalatestplus:scalacheck-1-18_3", version.ref = "scalatestplus" }
-scalatest-s213 = "org.scalatest:scalatest_2.13:3.3.0-alpha.2"
+scalatest-s213 = { module = "org.scalatest:scalatest_2.13", version.ref = "scalatest" }
 scalatest-s3 = { module = "org.scalatest:scalatest_3", version.ref = "scalatest" }
 scoverage-plugin = { module = "org.scoverage:org.scoverage.gradle.plugin", version.ref = "scoverage-plugin" }
 scoverage-runtime-s213 = { module = "org.scoverage:scalac-scoverage-runtime_2.13", version.ref = "scoverage-engine" }

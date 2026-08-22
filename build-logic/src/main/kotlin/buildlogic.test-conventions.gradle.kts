@@ -246,7 +246,7 @@ fun JvmTestSuite.applyMockitoAgent() {
 
 fun JvmTestSuite.applyScalaTest() {
     dependencies {
-        val builderScalaVersion: String by project
+        val builderScalaVersion = project.findProperty("builderScalaVersion") as String?
 
         // scalatestplus-junit5 is listed as runtimeOnly, but requires implementation for JUnitSuiteLike and JUnitSuite
         if (builderScalaVersion == "3") {

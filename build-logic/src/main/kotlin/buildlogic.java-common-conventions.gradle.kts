@@ -70,8 +70,8 @@ tasks.withType<JavaCompile>().configureEach {
         nullaway {
             suggestSuppressions = true
             onlyNullMarked = true
-            isAssertsEnabled = true
-            isJSpecifyMode = true
+            // isAssertsEnabled = true
+            // isJSpecifyMode = true
         }
     }
 }

@@ -27,10 +27,10 @@ pluginManagement {
         maven("https://jitpack.io")
     }
 
-    val foojayResolverPluginVersionversion: String by settings
-    val palantirPluginVersion: String by settings
-    val quarkusPlatformVersion: String by settings
-    val refreshVersionsPluginVersion: String by settings
+    val foojayResolverPluginVersionversion = providers.gradleProperty("foojayResolverPluginVersion").get()
+    val palantirPluginVersion = providers.gradleProperty("palantirPluginVersion").get()
+    val quarkusPlatformVersion = providers.gradleProperty("quarkusPlatformVersion").get()
+    val refreshVersionsPluginVersion = providers.gradleProperty("refreshVersionsPluginVersion").get()
 
     plugins {
         id("org.gradle.toolchains.foojay-resolver-convention") version foojayResolverPluginVersionversion
