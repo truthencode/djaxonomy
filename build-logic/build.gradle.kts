@@ -20,11 +20,11 @@ plugins {
   `kotlin-dsl`
 }
 
-val kotlinVersion: String by project
-val quarkusPlatformVersion: String by project
-val jandexPluginVersion: String by project
-val defaultJavaToolChainVersion: String? by project
-val kasechangeVersion: String by project
+val kotlinVersion = providers.gradleProperty("kotlinVersion").get()
+val quarkusPlatformVersion = providers.gradleProperty("quarkusPlatformVersion").get()
+val jandexPluginVersion = providers.gradleProperty("jandexPluginVersion").get()
+val defaultJavaToolChainVersion = providers.gradleProperty("defaultJavaToolChainVersion").getOrNull()
+val kasechangeVersion = providers.gradleProperty("kasechangeVersion").get()
 
 dependencies {
   implementation(libs.quarkus.gradle.plugin)

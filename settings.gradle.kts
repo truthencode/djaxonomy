@@ -25,14 +25,9 @@
  * This project uses @Incubating APIs which are subject to change.
  */
 
-pluginManagement {
-    // kordamp plugin currently has compatibility issues with gradle 9.x
-    // val kordampGradlePluginVersion: String by settings
-    val mooltiverseNyxPluginVersion: String by settings
+pluginManagement {    
+    val mooltiverseNyxPluginVersion = providers.gradleProperty("mooltiverse.nyx.plugin.version").getOrElse("3.1.7")
     plugins {
-        // id("org.kordamp.gradle.project") version kordampGradlePluginVersion
-        // id("org.kordamp.gradle.jar") version kordampGradlePluginVersion
-        // id("org.kordamp.gradle.minpom") version kordampGradlePluginVersion
         id("com.mooltiverse.oss.nyx") version mooltiverseNyxPluginVersion
     }
 }

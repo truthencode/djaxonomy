@@ -31,9 +31,7 @@ plugins {
     id("buildlogic.quality-sonar")
 }
 
-val mockitoAgent by configurations.creating {
-    isTransitive = false
-}
+
 
 tasks.withType(Test::class.java) {
     val t = this
@@ -236,17 +234,24 @@ fun JvmTestSuite.applyJavaAssertions() {
     }
 }
 
-fun JvmTestSuite.applyMockitoAgent() {
+fun JvmTestSuite.applyMockitoAgent(proj: Project) {
+    val mockitoAgent = configurations.register("mockitoAgent")
     dependencies {
-        this.project.dependencies {
-            mockitoAgent(libs.mockito.core)
+        val t = this
+        proj.dependencies {
+            mockitoAgent(libs.mockito.core) { isTransitive = false }
+        }
+    }
+    targets.all {
+        testTask.configure {
+            jvmArgs.add("-javaagent:${mockitoAgent.get().asPath}")
         }
     }
 }
 
 fun JvmTestSuite.applyScalaTest() {
     dependencies {
-        val builderScalaVersion = project.findProperty("builderScalaVersion") as String?
+        val builderScalaVersion = providers.gradleProperty("builderScalaVersion") as String?
 
         // scalatestplus-junit5 is listed as runtimeOnly, but requires implementation for JUnitSuiteLike and JUnitSuite
         if (builderScalaVersion == "3") {
@@ -288,7 +293,7 @@ integrationTest by registering(JvmTestSuite::class)
 functionalTest by registering(JvmTestSuite::class)
 performanceTest by registering(JvmTestSuite::class)
  */
-        val test by getting(JvmTestSuite::class)
+        val test = named("test") // by getting(JvmTestSuite::class)
         val acceptanceTest = register<JvmTestSuite>("acceptanceTest")
         configureEach {
             if (this is JvmTestSuite) {
@@ -318,7 +323,7 @@ performanceTest by registering(JvmTestSuite::class)
 
 // Scala Specific
                 if (project.plugins.hasPlugin("scala")) {
-                    val builderScalaVersion: String by project
+                    val builderScalaVersion = project.findProperty("builderScalaVersion")
                     logger.info("Configuring ${project.name} for Scala$builderScalaVersion ${tt.name} Testing : ${this.name} ")
 
                     when (tt) {
@@ -329,13 +334,13 @@ performanceTest by registering(JvmTestSuite::class)
                             this.applyJUnitPioneer()
                             //   this.applyVintageEngine()
                             this.applyScalaTest()
-                            this.applyMockitoAgent()
+                            this.applyMockitoAgent(project)
 
                             targets {
-                                logger.warn("Configuring Scala Unit Test for ${project.name}")
+                                logger.debug("Configuring Scala Unit Test for ${project.name}")
                                 this.forEach { tg ->
                                     mapOf(tg.name to tg.testTask).forEach { (name, task) ->
-                                        logger.warn(
+                                        logger.debug(
                                             "$name : ${task.name}",
                                         )
                                     }
@@ -364,7 +369,7 @@ performanceTest by registering(JvmTestSuite::class)
 
                         TestTypes.Acceptance -> {
                             useJUnitJupiter()
-                            // using scala helper methods in test configuration so we need to make sure
+                            // using scala helper methods in test configuration, so we need to make sure
                             // scala is on the test classpath even if it's a kotlin / java etc. project
                             if (builderScalaVersion == "3") {
                                 this.applyScala3Depends()
@@ -375,7 +380,7 @@ performanceTest by registering(JvmTestSuite::class)
                             this.applyJupiterEngine()
                             this.applyVintageEngine()
                             this.applyJUnitPioneer()
-                            logger.info("adding scala acceptance stuff")
+                            logger.debug("adding scala acceptance stuff")
                             dependencies {
                                 implementation(libs.jade4j)
                             }
@@ -403,7 +408,7 @@ performanceTest by registering(JvmTestSuite::class)
                     this.applyJavaAssertions()
                     this.applyJUnitPioneer()
                 }
-// Concordion hasn't updated in 9 years, update to Guage for specs?
+// Concordion hasn't updated in 9 years, update to Gauge for specs?
                 // https://gauge.org (From makes of Selenium)
                 // https://github.com/getgauge/gauge-gradle-plugin
                 // // https://docs.taiko.dev/integrating_with_test_runners/#gauge

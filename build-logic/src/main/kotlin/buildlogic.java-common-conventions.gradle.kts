@@ -46,8 +46,8 @@ dependencies {
 }
 
 // See https://gist.github.com/adarro/0411f34ae1f048726b28e9f33e5c0a97 for JPMS revisit
-
-val defaultJavaToolChainVersion: String by project
+val fallbackJavaVersion = "21"
+val defaultJavaToolChainVersion = providers.gradleProperty("defaultJavaToolChainVersion").getOrElse(fallbackJavaVersion)
 
 val javaToolchainVersion =
     provider {
@@ -68,10 +68,10 @@ tasks.withType<JavaCompile>().configureEach {
         disableWarningsInGeneratedCode = true
 
         nullaway {
-            suggestSuppressions = true
+//            suggestSuppressions = true
             onlyNullMarked = true
-            // isAssertsEnabled = true
-            // isJSpecifyMode = true
+            assertsEnabled = true
+            jspecifyMode = true
         }
     }
 }

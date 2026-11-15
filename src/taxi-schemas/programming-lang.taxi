@@ -41,12 +41,12 @@ namespace io.truthencode.taxi.jvm {
     A dependency MAY support multiple notations and formats as well as version ranges depending on the context of the application.]]
     type Dependency inherits String
     
-    [[A package is a collection of one or more artifacts usually versioned and published as a compelete unit.
+    [[A package is a collection of one or more artifacts usually versioned and published as a complete unit.
     Packaging may include the process of adding descriptors for various Packagemanagers or launch environments
     such as JBang, Homebrew, Snapcraft etc via a DeploymentTool such as JReleaser]]
     type Package inherits String
     
     [[A descriptor in generally added to an artifact or annotated as metadata for a target environment or release.
-    This should not be used directly, but implemented based on case.  i.e. an OSGI manifest, OPENApi doc, Homebrew meta, Java Module or automaatic-module-name manifest entry ]]
+    This should not be used directly, but implemented based on case.  i.e. an OSGI manifest, OPENApi doc, Homebrew meta, Java Module or automatic-module-name manifest entry ]]
     type Descriptor inherits String
 }
