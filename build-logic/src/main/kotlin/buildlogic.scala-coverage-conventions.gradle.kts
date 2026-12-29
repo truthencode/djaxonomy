@@ -7,7 +7,7 @@ plugins {
     id("org.scoverage")
 }
 val libs = the<LibrariesForLibs>()
-val builderScalaVersion: String by project
+val builderScalaVersion = project.property("builderScalaVersion") as String
 
 scoverage {
     scoverageVersion.set(libs.versions.scoverage.engine)

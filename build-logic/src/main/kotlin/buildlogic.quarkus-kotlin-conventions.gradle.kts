@@ -1,5 +1,5 @@
 plugins {
-    id("buildlogic.quarkus-common-conventions") apply false
+    id("buildlogic.quarkus-common-conventions") // apply false
 }
 
 dependencies {

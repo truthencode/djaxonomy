@@ -44,7 +44,7 @@ fun walkBack(
                 null
             }
 
-            // throw IOException("can not locate file $fileName")
+            // throw IOException("cannot locate file $fileName")
             RecurseValue.FINITE -> {
                 walkBack("../$fileName", recurse - 1, proj.rootProject)
             }
@@ -89,9 +89,9 @@ configure<com.diffplug.gradle.spotless.SpotlessExtension> {
     project.plugins.withId("scala") {
         logger.info("SPOTLESS: configuring scala formatting to ${project.name} (scalafmt)")
         scala {
-            val scalaFmtVersion: String by project
+            val scalaFmtVersion = providers.gradleProperty("scalaFmtVersion").orElse("3.11.5")
             // version and configFile are both optional
-            scalafmt(scalaFmtVersion).configFile(rootProject.file(".scalafmt.conf"))
+            scalafmt(scalaFmtVersion.get()).configFile(rootProject.file(".scalafmt.conf"))
             target("**/src/**/*.scala")
             licenseHeaderFile(project.rootProject.file("gradle/LICENSE_HEADER_JAVA"), "package ")
         }
@@ -100,7 +100,8 @@ configure<com.diffplug.gradle.spotless.SpotlessExtension> {
     project.plugins.withId("java") {
         logger.info("SPOTLESS: configuring java formatting to ${project.name} (googleJavaFormat)")
         java {
-            googleJavaFormat("1.25.2")
+            val googleJavaFormatVersion = providers.gradleProperty("googleJavaFormatVersion").orElse("1.25.2")
+            googleJavaFormat(googleJavaFormatVersion.get())
                 .aosp()
                 .reflowLongStrings()
                 .formatJavadoc(true)
@@ -114,7 +115,7 @@ configure<com.diffplug.gradle.spotless.SpotlessExtension> {
 }
 
 tasks.withType<SpotlessTask> {
-    // unsure why this is necessary
+    // unsure why this is necessary,
     // possibly due to a non-standard project layout or additional source sets?
     if (project.plugins.hasPlugin("java")) {
         logger.info("explicitly adding java compile task dependency to spotless task ${this.name}")

@@ -27,13 +27,13 @@ val gitHubBaseSite = "https://github.com/$gitHubAccountName/${project.name}"
 val siteIssueTracker = "$gitHubBaseSite/issues"
 val gitExtension = "${project.name}.git"
 val siteScm = "$gitHubBaseSite/$gitExtension"
-val JvmMajorTarget: String by project
+// val JvmMajorTarget: String by project
 
 group = "io.truthencode"
 
 // val releaseActive: Boolean? = rootProject.findProperty("release") as Boolean?
 
-val project_description: String by project
+// val project_description = providers.gradleProperty("project.description").getOrElse("A project for managing dependencies and taxonomy")
 
 // config {
 // //    release = if (releaseActive != null) releaseActive!! else false

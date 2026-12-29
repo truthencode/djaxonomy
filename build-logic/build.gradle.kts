@@ -20,11 +20,11 @@ plugins {
   `kotlin-dsl`
 }
 
-val kotlinVersion: String by project
-val quarkusPlatformVersion: String by project
-val jandexPluginVersion: String by project
-val defaultJavaToolChainVersion: String? by project
-val kasechangeVersion: String by project
+val kotlinVersion = providers.gradleProperty("kotlinVersion").get()
+val quarkusPlatformVersion = providers.gradleProperty("quarkusPlatformVersion").get()
+val jandexPluginVersion = providers.gradleProperty("jandexPluginVersion").get()
+val defaultJavaToolChainVersion = providers.gradleProperty("defaultJavaToolChainVersion").getOrNull()
+val kasechangeVersion = providers.gradleProperty("kasechangeVersion").get()
 
 dependencies {
   implementation(libs.quarkus.gradle.plugin)
@@ -81,3 +81,8 @@ kotlin {
     // (this as JavaToolchainSpec).vendor.set(JvmVendorSpec.GRAAL_VM)
   }
 }
+
+// Helper function that transforms a Gradle Plugin alias from a
+// Version Catalog into a valid dependency notation for buildSrc
+fun DependencyHandlerScope.plugin(plugin: Provider<PluginDependency>) =
+    plugin.map { "${it.pluginId}:${it.pluginId}.gradle.plugin:${it.version}" }

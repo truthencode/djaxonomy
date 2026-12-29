@@ -36,7 +36,13 @@ tasks.withType<KotlinCompile>().configureEach {
     }
 }
 
-val defaultJavaToolChainVersion: String by project
+val fallbackJavaVersion = "21"
+val defaultJavaToolChainVersion = providers.gradleProperty("defaultJavaToolChainVersion").getOrElse(fallbackJavaVersion)
+
+val javaToolchainVersion =
+    provider {
+        defaultJavaToolChainVersion.toInt()
+    }
 
 dependencies {
     constraints {
