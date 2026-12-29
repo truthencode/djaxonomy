@@ -32,7 +32,7 @@ repositories {
     }
 }
 val libs = the<LibrariesForLibs>()
-val builderScalaVersion: String by project
+val builderScalaVersion = project.property("builderScalaVersion") as String
 dependencies {
     /*
     https://github.com/fthomas/refined
@@ -72,7 +72,7 @@ dependencies {
 //                    listOf(
 //                        "-feature",
 //                        "-explain",
-//                        "-Wsafe-init", // Added per Quarkus - Scala3 extension notes along with semanticdb
+//                        "-Wsafe-init", // Added per Quarkus - Scala3 extension notes along with semantic db
 //                        "-Xsemanticdb",
 //                        "-semanticdb-target",
 //                        project.layout.buildDirectory
@@ -108,7 +108,7 @@ dependencies {
 //    }
 // }
 
-// OpenApi code / schema generation
+// OpenAPI code / schema generation
 
 // val apiSpec: FileCollection = project.rootProject.layout.files("$rootDir/specs/ddo-fatespinner-oas3-swagger.yaml")
 // Location of Avro schema files

@@ -190,7 +190,7 @@ fun JvmTestSuite.applyConcordionAcceptanceTest() {
 
 fun JvmTestSuite.applyScala2Depends() {
     dependencies {
-        implementation(libs.scala2.library)
+        implementation(libs.scala.library.s2)
         implementation(libs.logback.classic)
         implementation(libs.typesafe.scala.logging.s213)
         implementation(libs.enumeratum.s213)
@@ -200,7 +200,7 @@ fun JvmTestSuite.applyScala2Depends() {
 
 fun JvmTestSuite.applyScala3Depends() {
     dependencies {
-        implementation(libs.scala3.library)
+        implementation(libs.scala.library.s3)
         implementation(libs.logback.classic)
         implementation(libs.typesafe.scala.logging.s3)
         implementation(libs.enumeratum.s3)

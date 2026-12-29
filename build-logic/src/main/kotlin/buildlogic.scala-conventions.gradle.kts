@@ -25,7 +25,7 @@ plugins {
 //    id("buildlogic.scala-coverage-conventions")
 }
 val libs = the<LibrariesForLibs>()
-val builderScalaVersion: String by project
+val builderScalaVersion = project.property("builderScalaVersion") as String
 
 scala {
 
